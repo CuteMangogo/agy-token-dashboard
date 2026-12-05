@@ -1,0 +1,16 @@
+{
+  "name": "agy-token-dashboard",
+  "displayName": "Token Dashboard",
+  "version": "1.0.0",
+  "description": "Local conversation token analytics MCP App for Antigravity sidebars: read-only parser for transcript.jsonl with category breakdowns, daily trends, conversation rankings, and rolling 5h/weekly quota tracking.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Token Dashboard to see which conversations used the most tokens this week",
+    "Inspect step-by-step token breakdown for the current conversation",
+    "Sync my weekly quota usage to the Token Dashboard"
+  ],
+  "author": {
+    "name": "CuteMangogo"
+  },
+  "repository": "https://github.com/CuteMangogo/agy-token-dashboard"
+}

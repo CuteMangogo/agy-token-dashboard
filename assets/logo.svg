@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Token 统计">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6b8dff"/>
+      <stop offset="55%" stop-color="#5b7cff"/>
+      <stop offset="100%" stop-color="#a06bff"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.86"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ffe9b8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#bg)"/>
+
+  <!-- 递增柱：会话消耗趋势 -->
+  <rect x="30" y="74" width="16" height="26" rx="5" fill="url(#b1)"/>
+  <rect x="56" y="58" width="16" height="42" rx="5" fill="url(#b2)"/>
+  <rect x="82" y="40" width="16" height="60" rx="5" fill="url(#b3)"/>
+
+  <!-- 基线 -->
+  <rect x="26" y="104" width="76" height="4" rx="2" fill="#ffffff" opacity="0.35"/>
+</svg>

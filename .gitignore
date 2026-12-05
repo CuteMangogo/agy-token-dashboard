@@ -1,0 +1,10 @@
+node_modules/
+app/node_modules/
+app/.build/
+data/
+_preview/
+_vendor/
+_probe/
+*.log
+.DS_Store
+Thumbs.db
